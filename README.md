@@ -3,7 +3,7 @@
 A responsive weather forecasting web application that provides real-time weather data, hourly forecasts, 5-day forecasts, interactive maps, and graphical analysis using modern web technologies.
 
 ## 🚀 Live Demo
-🔗 https://your-username.github.io/weather-forecast-app/
+🔗 https://kashishmah.github.io/Weather-Forecast-Website/
 
 ## 📂 GitHub Repository
 🔗 https://github.com/kashishmah/Weather-Forecast-Website
@@ -43,4 +43,5 @@ A responsive weather forecasting web application that provides real-time weather
 
 ## 👨‍💻 Author
 Kashish Maheshwari
+
 
