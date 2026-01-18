@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    transition: background-image 0.6s ease, background-color 0.6s ease;
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.55);
+    min-height: 100vh;
+}
+
+/* Night mode UI */
+body.night .overlay {
+    background: rgba(0, 0, 0, 0.75);
+}
+
+body.night .weather-card,
+body.night .card-small {
+    background: rgba(30, 30, 30, 0.95);
+    color: #f1f1f1;
+}
+
+.section-title {
+    color: #ffffff;
+}
+
+/* Search */
+.search-box {
+    background: #e3f2fd;
+    border-radius: 30px;
+}
+
+/* Weather card */
+.weather-card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* Forecast cards */
+.card-small {
+    min-width: 140px;
+    background: rgba(255, 255, 255, 0.9);
+    margin-right: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Icons */
+.weather-card img {
+    width: 70px;
+}
+
+#map {
+    height: 300px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+
+
+/* Mobile spacing */
+@media (max-width: 576px) {
+    h1 { font-size: 2rem; }
+    .weather-card img { width: 60px; }
+}

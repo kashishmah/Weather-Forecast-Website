@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather Forecast Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Leaflet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="overlay">
+<div class="container py-4">
+
+    <!-- Search -->
+    <div class="row justify-content-center mb-3">
+        <div class="col-12 col-md-8 d-flex gap-2">
+            <input type="text" id="cityInput"
+                   class="form-control form-control-lg search-box"
+                   placeholder="Search city...">
+            <button class="btn btn-primary btn-lg" onclick="searchCity()">Search</button>
+        </div>
+    </div>
+
+    <!-- City -->
+    <h2 id="city" class="text-center text-white mb-1">Loading...</h2>
+    <p id="locationStatus" class="text-center text-light"></p>
+    <p id="coords" class="text-center text-light"></p>
+
+    <!-- Current -->
+    <div class="row justify-content-center mb-4">
+        <div class="col-12 col-md-6 text-center weather-card">
+            <div class="d-flex justify-content-center gap-2">
+                <img id="dayNightIcon" width="40">
+                <img id="icon">
+            </div>
+            <h1 id="temp">--°C</h1>
+            <p id="desc"></p>
+<p id="minmax"></p>
+<p id="feels"></p>
+
+<p id="hw-line" class="d-flex justify-content-center align-items-center gap-3">
+    <span id="humidity"></span>
+    <span id="wind"></span>
+</p>
+
+
+        </div>
+    </div>
+
+    <!-- Hourly -->
+    <h4 class="section-title">Hourly Forecast</h4>
+    <div id="hourly" class="d-flex overflow-auto mb-4"></div>
+
+    <!-- Daily -->
+    <h4 class="section-title">5-Day Forecast</h4>
+    <div id="daily" class="d-flex overflow-auto mb-4"></div>
+
+    <!-- Graph -->
+    <h4 class="section-title">Area Graph</h4>
+    <div class="bg-white p-3 rounded mb-4">
+        <canvas id="weatherChart"></canvas>
+    </div>
+
+    <!-- Map -->
+    <h4 class="section-title">Map</h4>
+    <div id="map"></div>
+
+</div>
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
