@@ -6,7 +6,7 @@ A responsive weather forecasting web application that provides real-time weather
 🔗 https://your-username.github.io/weather-forecast-app/
 
 ## 📂 GitHub Repository
-🔗 https://github.com/your-username/weather-forecast-app
+🔗 https://github.com/kashishmah/Weather-Forecast-Website
 
 ## 🛠️ Technologies Used
 - HTML5
@@ -43,3 +43,4 @@ A responsive weather forecasting web application that provides real-time weather
 
 ## 👨‍💻 Author
 Kashish Maheshwari
+
